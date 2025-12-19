@@ -1,0 +1,89 @@
+.header {
+    color: var(--bg-color);
+    background-image: url('images/6288409505.jpg');
+}
+
+h1 {
+    font-size: 30px;
+    margin: 0;
+    
+}
+h1, h2, h3 {
+    font-weight: var(--x-bold);
+    letter-spacing: -0.01em;
+    word-spacing: 0.01em;
+    text-transform: var(--text-transform-heading);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.searchBtn {
+    padding: 10px 15px;
+}
+
+.searchInput {
+    width: 500px;
+    height: 50px;
+    padding-left: 20px;
+}
+
+@media (min-width: 300px) {
+    :not(#tve) [data-css="tve-u-17f3b125717"] button {
+        font-size: 22px;
+        background-image: none !important;
+        background-color: rgb(71, 93, 220) !important;
+    }
+.tve-prevent-content-edit {
+    display: flex;
+}
+button, input[type="button"], input[type="reset"], input[type="submit"], .color .more-link, .front-page-4 .more-link, .image .more-link, .site-container a.button {
+    background-color: #0e763c;
+    border: 0;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1;
+    padding: 20px 25px;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: normal;
+    width: auto;
+}
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .output-container {
+            margin: 20px 0;
+            font-family: var(--font);
+            font-size: 1rem;
+            line-height: var(--line-height);
+            -webkit-font-smoothing: antialiased;
+            margin: 0;
+        }
+        .output-field {
+            width: 100%;
+            min-height: 150px;
+            padding: 15px;
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            background-color: #f8f9fa;
+            font-size: 16px;
+            line-height: 1.5;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .output-field:empty::before {
+            content: "Здесь будет выводиться информация...";
+            color: #999;
+            font-style: italic;
+        }
+        
